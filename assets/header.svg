@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0B0D"/>
+      <stop offset="1" stop-color="#16130D"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8A6A2F"/>
+      <stop offset="0.5" stop-color="#F1D9A6"/>
+      <stop offset="1" stop-color="#D9B779"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.3" r="0.55">
+      <stop offset="0" stop-color="#D9B779" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#D9B779" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#D9B779" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="r"><rect width="1200" height="300" rx="18"/></clipPath>
+    <style>
+      .fade{opacity:0;animation:in 1s cubic-bezier(.16,1,.3,1) forwards}
+      .d1{animation-delay:.15s}.d2{animation-delay:.35s}.d3{animation-delay:.55s}.d4{animation-delay:.75s}
+      @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+      .line{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.4s .5s cubic-bezier(.65,0,.35,1) forwards}
+      @keyframes draw{to{stroke-dashoffset:0}}
+      .orb{animation:float 7s ease-in-out infinite}
+      @keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(-14px,10px)}}
+      .ring{transform-origin:990px 150px;animation:spin 40s linear infinite}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      .dot{animation:blink 2.4s ease-in-out infinite}
+      @keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}
+      text{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+      .mono{font-family:'Fira Code',Consolas,Menlo,monospace}
+    </style>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <rect width="1200" height="300" fill="url(#glow)" class="orb"/>
+    <g class="ring" fill="none" stroke="#D9B779">
+      <circle cx="990" cy="150" r="96" stroke-opacity="0.35" stroke-dasharray="2 10"/>
+      <circle cx="990" cy="150" r="128" stroke-opacity="0.18"/>
+      <circle cx="990" cy="22" r="5" fill="#D9B779" stroke="none"/>
+    </g>
+    <g fill="none" stroke="url(#gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(940 108)">
+      <path d="M30 18 L8 42 L30 66" class="line"/>
+      <path d="M70 18 L92 42 L70 66" class="line"/>
+      <path d="M58 10 L42 74" class="line"/>
+    </g>
+    <text x="72" y="92" class="mono fade" font-size="16" fill="#D9B779" letter-spacing="3">@MORA22T · GIZA, EGYPT</text>
+    <text x="72" y="160" class="fade d1" font-size="60" font-weight="700" fill="#F6F3EC">Omar Tarek Amer</text>
+    <path d="M74 184 H494" stroke="url(#gold)" stroke-width="2" class="line"/>
+    <text x="72" y="222" class="fade d2" font-size="24" fill="#CFC8BA">Fullstack Developer · Final-year CS @ Nile University</text>
+    <g class="fade d3">
+      <circle cx="80" cy="258" r="5" fill="#3FB950" class="dot"/>
+      <text x="94" y="264" class="mono" font-size="15" fill="#9198A1">React · TypeScript · Django · PostgreSQL</text>
+    </g>
+    <rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="none" stroke="#D9B779" stroke-opacity="0.25"/>
+  </g>
+</svg>
