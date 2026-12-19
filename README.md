@@ -7,6 +7,7 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-tarek-amer)
+[![Portfolio](https://img.shields.io/badge/Portfolio-D9B779?style=flat-square&logo=googlechrome&logoColor=black)](https://mora22t.github.io)
 [![Gmail](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:omartarekabdelazim@gmail.com)
 
 </div>
@@ -136,6 +137,7 @@ I speak Arabic and English, and I'm slowly getting there with German.
 
 I'm always happy to talk about a project, an idea, or an opportunity.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-D9B779?style=for-the-badge&logo=googlechrome&logoColor=black)](https://mora22t.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-tarek-amer)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omartarekabdelazim@gmail.com)
 
