@@ -13,7 +13,7 @@
 
 <img src="assets/divider.svg" width="100%" />
 
-### Hey, I'm Omar 👋
+### Hey, I'm Omar
 
 I'm a final-year Computer Science student at Nile University and a part-time fullstack developer at Start Dynamics, where I've spent the last year and a half working on real business apps: invoicing, accounting, finance, and HR.
 
@@ -23,13 +23,13 @@ Outside the usual web stuff, I enjoy going lower-level (I helped add process che
 
 I speak Arabic and English, and I'm slowly getting there with German.
 
-### 🔭 Right now
+### Right now
 
-- 🏢 Working on Start Dynamics' helpdesk, built on Frappe, where I designed the theme
-- 🎓 Leading a team of five on our graduation project, a system that helps Nile University plan its course offerings and helps students plan their path
-- 🤖 Working through a Generative AI diploma, aiming at a RAG-based recommendation service for the project
+- Working on Start Dynamics' helpdesk, built on Frappe, where I designed the theme
+- Leading a team of five on our graduation project, a system that helps Nile University plan its course offerings and helps students plan their path
+- Working through a Generative AI diploma, aiming at a RAG-based recommendation service for the project
 
-### 🛠️ What I work with
+### What I work with
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,c,java,html,css&theme=dark" /><br/><br/>
@@ -48,20 +48,20 @@ I speak Arabic and English, and I'm slowly getting there with German.
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
 </p>
 
-### 📌 Things I've built
+### Things I've built
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[🎓 Course Offering Planning System](https://github.com/Mora22T/grad-project-frontend)** · <a href="https://github.com/Mora22T/grad-project-backend">backend</a><br/>
+**[Course Offering Planning System](https://github.com/Mora22T/grad-project-frontend)** · <a href="https://github.com/Mora22T/grad-project-backend">backend</a><br/>
 <sub>Our graduation project. I lead a team of five building planning tools for students, advisors, and coordinators.</sub><br/><br/>
 `React` `Vite` `Node.js` `PostgreSQL`
 
 </td>
 <td width="50%" valign="top">
 
-**[📈 Amazon Review Sentiment Pipeline](https://github.com/Mora22T/amazon-sentiment-bigdata)**<br/>
+**[Amazon Review Sentiment Pipeline](https://github.com/Mora22T/amazon-sentiment-bigdata)**<br/>
 <sub>Sentiment on 3.6M reviews with 86% accuracy, streamed end to end.</sub><br/><br/>
 `Spark` `Kafka` `Hadoop` `MongoDB` `Docker`
 
@@ -70,14 +70,14 @@ I speak Arabic and English, and I'm slowly getting there with German.
 <tr>
 <td width="50%" valign="top">
 
-**[🤝 SkillSwap](https://github.com/Mora22T/SkillSwap-Frontend)** · <a href="https://github.com/Mora22T/SkillSwap-Backend">backend</a><br/>
+**[SkillSwap](https://github.com/Mora22T/SkillSwap-Frontend)** · <a href="https://github.com/Mora22T/SkillSwap-Backend">backend</a><br/>
 <sub>A social app where students trade skills: feed, chat, and notifications.</sub><br/><br/>
 `React` `Node.js` `PostgreSQL` `CI`
 
 </td>
 <td width="50%" valign="top">
 
-**[🧠 xv6 Checkpoint/Restore](https://github.com/Mora22T/CSCI-315-Operating-Systems-Project)**<br/>
+**[xv6 Checkpoint/Restore](https://github.com/Mora22T/CSCI-315-Operating-Systems-Project)**<br/>
 <sub>Pause a running process to a file and bring it back later, inside the xv6 kernel.</sub><br/><br/>
 `C` `RISC-V` `OS`
 
@@ -86,14 +86,14 @@ I speak Arabic and English, and I'm slowly getting there with German.
 <tr>
 <td width="50%" valign="top">
 
-**[⚙️ MiniJava Compiler](https://github.com/Mora22T/CompilerDesignProject-MiniJava)**<br/>
+**[MiniJava Compiler](https://github.com/Mora22T/CompilerDesignProject-MiniJava)**<br/>
 <sub>Lexer, parser, and semantic analyzer for a subset of Java.</sub><br/><br/>
 `Python` `Compilers`
 
 </td>
 <td width="50%" valign="top">
 
-**[⛽ Fuel Efficiency Prediction](https://github.com/Mora22T/fuel-efficiency-prediction)**<br/>
+**[Fuel Efficiency Prediction](https://github.com/Mora22T/fuel-efficiency-prediction)**<br/>
 <sub>Predicting a car's MPG from EPA data; Random Forest reached R² 0.969.</sub><br/><br/>
 `scikit-learn` `Keras` `Streamlit`
 
@@ -102,14 +102,14 @@ I speak Arabic and English, and I'm slowly getting there with German.
 <tr>
 <td width="50%" valign="top">
 
-**[🏥 Emergency Department Database](https://github.com/Mora22T/CSCI-305_Database_Systems_Backend)** · <a href="https://github.com/Mora22T/CSCI-305_Database_Systems_Frontend">frontend</a><br/>
+**[Emergency Department Database](https://github.com/Mora22T/CSCI-305_Database_Systems_Backend)** · <a href="https://github.com/Mora22T/CSCI-305_Database_Systems_Frontend">frontend</a><br/>
 <sub>Cases, patients, doctors, and hospital operations in one schema.</sub><br/><br/>
 `SQL` `PostgreSQL` `JavaScript`
 
 </td>
 <td width="50%" valign="top">
 
-**[🧩 Maze Generator & Solver](https://github.com/Mora22T/CSCI-208-Design-And-Analysis-Of-Algorithms-Project)**<br/>
+**[Maze Generator & Solver](https://github.com/Mora22T/CSCI-208-Design-And-Analysis-Of-Algorithms-Project)**<br/>
 <sub>Races BFS, Dijkstra, and A* on generated mazes.</sub><br/><br/>
 `Python` `Tkinter` `Algorithms`
 
@@ -118,7 +118,7 @@ I speak Arabic and English, and I'm slowly getting there with German.
 <tr>
 <td width="50%" valign="top">
 
-**[📚 Student Course Management System](https://github.com/Mora22T/CSCI-207-Data-Structures-Project)**<br/>
+**[Student Course Management System](https://github.com/Mora22T/CSCI-207-Data-Structures-Project)**<br/>
 <sub>Students, courses, and waitlists on linked lists, a BST, and a hash table.</sub><br/><br/>
 `C++17` `Data Structures`
 
@@ -127,11 +127,12 @@ I speak Arabic and English, and I'm slowly getting there with German.
 </tr>
 </table>
 
-### 📈 Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mora22T&bg_color=0B0B0D&color=CFC8BA&line=D9B779&point=F6F3EC&area=true&area_color=D9B779&hide_border=true&custom_title=Contributions%20this%20year" width="100%" />
+### Activity
 
-### 📫 Say hi
+<p align="center"><img src="assets/activity.svg" width="100%" alt="Contribution activity over the last 31 days" /></p>
+
+### Say hi
 
 I'm always happy to talk about a project, an idea, or an opportunity.
 
